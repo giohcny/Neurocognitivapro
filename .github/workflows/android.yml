@@ -51,14 +51,14 @@ jobs:
 
       - name: Subir informe de pruebas
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: informe-pruebas
           path: app/build/reports/tests/
           if-no-files-found: ignore
 
       - name: Subir APK de depuración
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: neurocognitiva-debug-apk
           path: app/build/outputs/apk/debug/*.apk
